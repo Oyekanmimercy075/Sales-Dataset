@@ -27,7 +27,7 @@ BUSINESS QUESTION
 
 SKILLS DEMONSTRATED
 1. Data cleaning
-2. Exploratory Data Analu=ysis (EDA)
+2. Exploratory Data Analysis (EDA)
 3. Data Visualization
 4. Business Analysis
 5. Python Programming
